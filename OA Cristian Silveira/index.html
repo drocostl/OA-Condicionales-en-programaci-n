@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aventura del Guerrero</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Aventura del Guerrero</h1>
+  </header>
+
+  <main>
+    <section id="introduccion">
+        <h2>Introducción a las estructuras condicionales</h2>
+        <img src="imagenes/si-condicional.png" height=200>
+        <p>
+        Nosotros, los humanos, somos capaces de actuar de una forma u otra ante una determinada situación. Y gracias a la programación, podemos darle esa capacidad a las computadoras.</p>
+        <p>
+        En programación, las estructuras condicionales permiten que un programa tome decisiones 
+        basadas en si una condición es verdadera o falsa.  
+        Las más comunes son <code>if</code>, <code>else if</code> y <code>else</code>.
+        </p>
+      <button id="btnComenzar">Comenzar la aventura</button>
+    </section>
+
+    <section id="juego" style="display:none;">
+      <div id="historia"></div>
+      <div id="opciones"></div>
+      <button id="botonVolver" onclick="mostrarIntroduccion()">Volver al inicio</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+    <!-- FOOTER -->
+  <footer>
+    <p>Creado por Cristian Silveira – 2025</p>
+    <p>CC BY-NC-SA 4.0
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+    </p>
+  </footer>
+
+</body>
+</html>
